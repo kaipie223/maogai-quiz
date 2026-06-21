@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.claude/
+.vscode/
+.idea/
+
+# 用户个人数据（错题本）
+mistakes.json
+
+# 原始题库文件（较大，不上传）
+*.docx
